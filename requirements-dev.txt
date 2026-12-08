@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+# Optional second opinion for the metric tests (not a runtime dependency):
+scikit-learn>=1.3

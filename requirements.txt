@@ -1,0 +1,13 @@
+# Runtime dependencies.
+#
+# Command-line use (prepare / run / report / all / doctor / import-dataset) needs ONLY:
+#     PyYAML, pandas   (pandas brings numpy)
+# The browser interface additionally needs:
+#     streamlit, plotly
+# Lower bounds are used instead of exact pins because the exact combination has not been
+# installed together on Windows. The tests were run with Python 3.13, pandas 3.0.5 and
+# PyYAML 6.0.3 on Linux; the browser-interface packages could not be installed in that environment.
+PyYAML>=6.0
+pandas>=2.0
+streamlit>=1.35
+plotly>=5.18
